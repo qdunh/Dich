@@ -1,0 +1,6 @@
+{
+  "name": "Dịch",
+  "description": "Ứng dụng dịch ngôn ngữ Tiếng Trung, Tiếng Anh và Tiếng Việt theo phong cách tự nhiên, chuẩn xác như người bản xứ, hiển thị Pinyin chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
